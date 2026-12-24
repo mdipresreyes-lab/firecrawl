@@ -1,3 +1,5 @@
+Before any task, read WIKI.md and follow its Protocol section. Verify the wiki is current before starting. Sign and date-stamp every wiki change with agent, machine, date, and why.
+
 Firecrawl is a web scraper API. The directory you have access to is a monorepo:
  - `apps/api` has the actual API and worker code
  - `apps/*-sdk` are various SDKs
